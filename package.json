@@ -7,7 +7,7 @@
   "description": "Ce dépôt regroupe mes cours, notes et exercices réalisés au fur et à mesure de mon apprentissage du développement.",
   "main": "index.js",
   "devDependencies": {
-    "vite": "^8.3.3"
+    "vite": "^8.3.7"
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
